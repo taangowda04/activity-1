@@ -1,0 +1,6 @@
+C/C++ Development Environment Setup
+
+VS Code was used as the development environment.
+Git was verified using git --version.
+GCC was verified using gcc --version.
+A Hello World C program was compiled and executed successfully.
